@@ -1,6 +1,6 @@
-# Creating, building and running rust programs using Cargo
+# Cargo commands
 
-cargo commands to create, build and run rust programs.
+cargo commands to create, build, run and add dependencies to rust programs.
 
 ## Create a binary folder using cargo
 ```bash
@@ -16,4 +16,9 @@ cargo build
 ## Build and run in a single command
 ```bash
 cargo run
+```
+
+## Adding dependencies
+```bash
+cargo add regex # or <name_of_the_dependency>
 ```
